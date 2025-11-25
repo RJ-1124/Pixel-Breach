@@ -5,9 +5,9 @@ Live Demonstration Video
 https://drive.google.com/file/d/1Jcd2oYKOR7OhQrtTkvd4-RU6SKcHGREa/view?usp=drive_link
 
 Team
-Michael Schlichting Barbey - Offensive Security Engineer - https://www.linkedin.com/in/michaelbarbey/
-Justin Lui - Security Analyst & Scrum Master - https://www.linkedin.com/in/Justin-Lui/
-Tahanni Ahmed - System Admin - https://www.linkedin.com/in/tahanni-ahmed-207285234/
+Michael Schlichting Barbey - Offensive Security Engineer - https://www.linkedin.com/in/michaelbarbey/ ;
+Justin Lui - Security Analyst & Scrum Master - https://www.linkedin.com/in/Justin-Lui/ ;
+Tahanni Ahmed - System Admin - https://www.linkedin.com/in/tahanni-ahmed-207285234/ ;
 
 Role - Security Ananlyst
 
