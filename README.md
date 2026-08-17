@@ -8,6 +8,7 @@ Team
 Michael Schlichting Barbey - Offensive Security Engineer - https://www.linkedin.com/in/michaelbarbey/ ;
 Justin Lui - Security Analyst & Scrum Master - https://www.linkedin.com/in/Justin-Lui/ ;
 Tahanni Ahmed - System Admin - https://www.linkedin.com/in/tahanni-ahmed-207285234/ ;
+Rabten Jangchup - Security Analyst - www.linkedin.com/in/rabten-jangchup ;
 
 Role - Security Ananlyst
 
